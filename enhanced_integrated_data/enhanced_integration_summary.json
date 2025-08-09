@@ -1,0 +1,37 @@
+{
+  "total_arabic_entries": 1222,
+  "total_english_entries": 287,
+  "arabic_categories": {
+    "concentration_issues": 271,
+    "weight_changes": 226,
+    "psychomotor_changes": 120,
+    "sleep_issues": 117,
+    "depression": 109,
+    "fatigue": 101,
+    "suicidal_thoughts": 100,
+    "worthlessness": 98,
+    "anhedonia": 80
+  },
+  "english_categories": {
+    "general_support": 241,
+    "social_issues": 11,
+    "anxiety": 9,
+    "stress": 9,
+    "fatigue": 8,
+    "sleep_issues": 3,
+    "depression": 2,
+    "loneliness": 2,
+    "concentration_issues": 1,
+    "family_issues": 1
+  },
+  "integration_features": [
+    "Bilingual language detection and response",
+    "Enhanced crisis detection",
+    "Culturally-sensitive guidance",
+    "Evidence-based interventions",
+    "Real dataset examples integration"
+  ],
+  "created_at": "2025-08-04T21:29:51.867031",
+  "system_prompt_updated": true,
+  "crisis_responses_enhanced": true
+}

@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: saudi-counselor-api
+    env: python
+    plan: free
+    buildCommand: |
+      pip install -r requirements.txt
+      python scripts/pdf2chunks.py
+      python scripts/setup_vectordb.py
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.9.16
+      - key: OPENROUTER_API_KEY
+        value: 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
+      - key: ENVIRONMENT
+        value: production
+    healthCheckPath: /healthz
+    autoDeploy: true
+    region: oregon 

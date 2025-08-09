@@ -1,0 +1,22 @@
+{
+  "total_documents": 186,
+  "quran_documents": 25,
+  "hadith_documents": 15,
+  "clinical_documents": 48,
+  "cultural_documents": 36,
+  "assessment_documents": 30,
+  "saudi_documents": 32,
+  "expansion_factor": 10,
+  "created_at": "2025-08-04T21:04:44.568194",
+  "categories": {
+    "religious": 40,
+    "clinical": 48,
+    "cultural": 36,
+    "assessment": 30,
+    "saudi_cultural": 32
+  },
+  "languages": {
+    "arabic": 108,
+    "english": 78
+  }
+}

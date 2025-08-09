@@ -1,0 +1,17 @@
+{
+  "total_documents": 120,
+  "islamic_documents": 50,
+  "clinical_documents": 50,
+  "assessment_documents": 20,
+  "enlargement_factor": 10,
+  "created_at": "2025-08-04T20:47:14.753520",
+  "categories": {
+    "cultural": 50,
+    "clinical": 50,
+    "assessment": 20
+  },
+  "languages": {
+    "arabic": 50,
+    "english": 70
+  }
+}
